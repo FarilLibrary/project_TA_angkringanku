@@ -13,12 +13,25 @@
 
 <!-- Replace these paths with your actual application screenshots -->
 
-| Dashboard | Transaction | Financial Report |
-|:---:|:---:|:---:|
-| ![Dashboard](<img width="951" height="1654" alt="Angkringan Budi Finance Dashboard" src="https://github.com/user-attachments/assets/95830502-5229-42f3-b78c-6861239a8063" />
-) | ![Transaction](<img width="949" height="1657" alt="Riwayat Transaksi Angkringan Budi" src="https://github.com/user-attachments/assets/b899b837-5f36-43f3-9eb6-422ec9dbc780" />
-) | ![Financial Report](<img width="1331" height="1182" alt="Angkringan Budi Financial Dashboard" src="https://github.com/user-attachments/assets/178511f5-3697-460f-9189-77e390bc816b" />
-) |
+## 📱 Application Preview | Tampilan Aplikasi
+
+### Dashboard | Halaman Utama
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/95830502-5229-42f3-b78c-6861239a8063" width="300" alt="AngkringanKu Dashboard"/>
+</p>
+
+### Transaction | Riwayat Transaksi
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/b899b837-5f36-43f3-9eb6-422ec9dbc780" width="300" alt="AngkringanKu Transaction History"/>
+</p>
+
+### Financial Report | Laporan Keuangan
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/178511f5-3697-460f-9189-77e390bc816b" width="650" alt="AngkringanKu Financial Report"/>
+</p>
 
 ---
 
