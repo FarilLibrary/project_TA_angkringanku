@@ -1,0 +1,59 @@
+name: aplikasi_akuntansi_angkringan
+description: "Aplikasi Akuntansi UMKM Angkringan"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase
+  firebase_core: ^2.25.4
+  firebase_auth: ^4.17.4
+  firebase_storage: ^11.6.6
+  cloud_firestore: ^4.15.9
+
+  # Utility
+  intl: ^0.18.0
+  http: ^1.2.0
+  shared_preferences: ^2.2.3
+  path_provider: ^2.1.5
+
+  # Image
+  image_picker: ^1.0.7
+
+  # PDF & Export
+  pdf: ^3.10.7
+  excel: ^2.1.0
+  printing: 5.13.1
+  open_filex: ^4.5.0
+  share_plus: ^7.2.1
+
+  # Chart
+  fl_chart: ^0.68.0
+
+  # Icons
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter_launcher_icons:
+  android: true
+  image_path: "assets/images/icon/icon_angkringanku.png"
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/onboarding/
+    - assets/images/icon/
